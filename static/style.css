@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+/* -------- LOGIN PAGE -------- */
+.login-container {
+    width: 100%;
+    max-width: 400px;      /* أقصى عرض للفورم */
+    margin: 120px auto;    /* مركزي عموديًا وأفقيًا */
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: center;    /* محتوى داخل الفورم مركزي */
+}
+
+/* -------- LOGIN INPUT -------- */
+.login-container input[type="text"] {
+    width: 80%;            /* 80% من عرض الفورم */
+    padding: 14px;         /* حجم جيد للكتابة */
+    font-size: 16px;       /* حجم نص مناسب */
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+/* -------- LOGIN BUTTON -------- */
+.login-container button {
+    width: 50%;           /* نصف عرض الفورم */
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    background: #0078ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background: #005fcc;
+}
+
+/* -------- CHAT PAGE -------- */
+.chat-wrapper {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+#chatbox {
+    width: 100%;
+    height: 70vh;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    overflow-y: auto;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.message-user {
+    background: #d9eaff;
+    padding: 12px;
+    margin: 8px;
+    border-radius: 12px;
+    width: fit-content;
+    max-width: 70%;
+    margin-left: auto;
+    word-wrap: break-word;
+}
+
+.message-bot {
+    background: #eeeeee;
+    padding: 12px;
+    margin: 8px;
+    border-radius: 12px;
+    width: fit-content;
+    max-width: 70%;
+    word-wrap: break-word;
+}
+
+.chat-input-area {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+#message_input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+#submit-btn {
+    padding: 12px 20px;
+    background: #0078ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#submit-btn:hover {
+    background: #005fcc;
+}
+
+/* -------- Typing Animation -------- */
+.typing-dots span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin: 0 2px;
+    background: #555;
+    border-radius: 50%;
+    opacity: 0.4;
+    animation: blink 1.4s infinite both;
+}
+
+.typing-dots span:nth-child(1) { animation-delay: 0s; }
+.typing-dots span:nth-child(2) { animation-delay: 0.2s; }
+.typing-dots span:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes blink {
+    0%, 80%, 100% { opacity: 0.4; }
+    40% { opacity: 1; }
+}
